@@ -18,7 +18,7 @@ FONA_KRASA = (25, 30, 45)        # Tumši zils fons (R, G, B)
 SPELETAJA_KRASA = (50, 200, 120) # Zaļš spēlētājs
 MONETAS_KRASA = (255, 215, 0)    # Zelta monēta
 TEKSTA_KRASA = (255, 255, 255)   # Balts teksts
-ATRUMS = 5                       # Spēlētāja kustības ātrums
+ATRUMS = 8                       # Spēlētāja kustības ātrums
 
 # --- 2. LOGA UN OBJEKTU IZVEIDE ---
 ekrans = pygame.display.set_mode((PLATUMS, AUGSTUMS))
